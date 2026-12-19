@@ -1,0 +1,3 @@
+{"id": "geography", "reference": "New Delhi is the capital of India", "prediction": "New Delhi is the capital of India", "required": ["New Delhi"]}
+{"id": "math", "reference": "The result is 42", "prediction": "The result is 24", "required": ["42"]}
+{"id": "summary", "reference": "Revenue increased while cost fell", "prediction": "Revenue increased", "required": ["cost fell"]}
